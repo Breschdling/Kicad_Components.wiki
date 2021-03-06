@@ -130,6 +130,7 @@ Documentation layer are used for assembly drawings and design data exchange. 
  | F.SilkS | Top layer printing | silk screen | Component designator printing. Text should be limited to component designators. |
  | F.Mask | Solder mask opening for pads, via etc. | solder mask | Drawn area is NOT covered with solder mask |
  | F.CrtYd | Visual support for component placement | mechanical | Not related to PCB production data |
- | F.Fab | Top layer | Component outline for documentation | mechanical | Used to create assembly drawing. Not related to production process. Text should be limited to component designators. |
+ | F.Fab | Top layer | Component outline for documentation | mechanical | Used to create assembly drawing. |
 
-
+References
+    • [KiCad Component Library Editor](http://docs.kicad-pcb.org/stable/en/eeschema.html#component-library-editor)
